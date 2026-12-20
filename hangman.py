@@ -1,4 +1,3 @@
-
 import random
 
 words = ["apple", "python", "computer", "school", "flower"]
